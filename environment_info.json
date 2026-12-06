@@ -1,0 +1,17 @@
+{
+    "python_version": "3.12.16",
+    "operating_system": "Windows",
+    "architecture": "AMD64",
+    "llm_mode": "mock",
+    "dependencies": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "requests": "2.34.2",
+        "pydantic": "2.14.4",
+        "langchain-core": "1.9.1",
+        "chromadb": "1.5.9",
+        "ipykernel": "7.4.0"
+    }
+}
